@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="index.css">
+<title>Hedy Lamarr - Cards com Popups</title>
+</head>
+<body>
+<div class="container">
+<header class="header">
+<h1>Hedy Lamarr</h1>
+<p class="subtitle">Atriz de Hollywood e inventora genial</p>
+</header>
+ 
+        <!-- Card 1 - Biografia -->
+<div class="card">
+<div class="card-header">
+<span class="card-icon">🎬</span>
+<h2>Biografia</h2>
+</div>
+<div class="card-content">
+<img src="./imagem/OIP.webp" alt="Hedy Lamarr" class="card-img">
+<p>Hedy Lamarr foi uma atriz de Hollywood e inventora genial, conhecida por criar a base tecnológica do Wi-Fi e do Bluetooth. Ela nasceu como Hedwig Eva Maria Kiesler em 9 de novembro de 1914, em Viena, Áustria, filha de pais judeus, embora tenha mantido sua herança em segredo durante a vida. Desde a infância, demonstrou interesse por ciência e tecnologia, estudando balé e piano antes dos 10 anos, mas acabou se dedicando ao cinema na adolescência.</p>
+</div>
+</div>
+ 
+        <!-- Card 2 - Realizações -->
+<div class="card">
+<div class="card-header">
+<span class="card-icon">🏆</span>
+<h2>Realizações</h2>
+</div>
+<div class="card-content">
+<img src="https://cdn.futura-sciences.com/sources/images/hedy-lamarr-wifi.jpeg" alt="Hedy Lamarr invenção" class="card-img">
+<p>Hedy Lamarr fez contribuições significativas para a tecnologia durante a Segunda Guerra Mundial...</p>
+<button type="button" class="btn-popup" data-popup="realizacoes">🔴 Ver mais realizações</button>
+</div>
+</div>
+ 
+        <!-- Card 3 - Curiosidades -->
+<div class="card">
+<div class="card-header">
+<span class="card-icon">💡</span>
+<h2>Curiosidades</h2>
+</div>
+<div class="card-content">
+
+<img src="https://s2-techtudo.glbimg.com/leAjN5qnvtvd6bLEwagBcMjrJG4=/0x0:1600x900/888x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_08fbf48bc0524877943fe86e43087e7a/internal_photos/bs/2022/Y/V/M9VQ0ORLqt0Ab4BHp5QQ/mv5bmdhinde3ywmtzmnmyi00zjcyltk4ymutmgy0odizodzjoddhxkeyxkfqcgdeqxvyntc5otmwotq-.-v1-.jpg" alt="width="300 height="300">
+
+<p>Hedy Lamarr possui diversas curiosidades fascinantes sobre sua vida e carreira...</p>
+<button type="button" class="btn-popup" data-popup="curiosidades">🔴 Ver curiosidades</button>
+</div>
+</div>
+ 
+        <!-- Card 4 - Problemas e Desafios -->
+<div class="card">
+<div class="card-header">
+<span class="card-icon">⚠️</span>
+<h2>Problemas e Desafios</h2>
+</div>
+<div class="card-content">
+<h3>Uma mulher genial não reconhecida</h3>
+<p>Até recentemente, a inovação de Lamarr passou despercebida...</p>
+<button type="button" class="btn-popup" data-popup="desafios">🔴 Ver desafios enfrentados</button>
+</div>
+</div>
+ 
+        <!-- Card 5 - Datas Importantes -->
+<div class="card">
+<div class="card-header">
+<span class="card-icon">📅</span>
+<h2>Datas Importantes</h2>
+</div>
+<div class="card-content">
+<p>Conheça os marcos históricos da vida e legado de Hedy Lamarr...</p>
+<button type="button" class="btn-popup" data-popup="datas">🔴 Ver datas importantes</button>
+</div>
+</div>
+</div>
+ 
+    <!-- POPUP - Realizações -->
+<div id="popup-realizacoes" class="popup">
+<div class="popup-content">
+<div class="popup-header">
+<h2>🏆 Realizações de Hedy Lamarr</h2>
+<span class="popup-close">&times;</span>
+</div>
+<div class="popup-body">
+<img src="https://cdn.futura-sciences.com/sources/images/hedy-lamarr-wifi.jpeg" alt="Invenção de Hedy Lamarr" class="popup-img">
+<p>Hedy Lamarr, uma atriz e inventora austríaca, fez contribuições significativas para a tecnologia durante a Segunda Guerra Mundial. Ela, junto com o compositor George Antheil, desenvolveu um sistema de comunicação baseado em <strong>"salto de frequência"</strong>, que evitava a interceptação de sinais de rádio pelas forças inimigas.</p>
+<p>Este sistema, que mudava rapidamente a frequência dos sinais, se tornou um marco fundamental nas tecnologias de telecomunicações modernas, como <strong>Wi-Fi, Bluetooth e GPS</strong>.</p>
+<p>Lamarr e Antheil patentearam seu sistema em <strong>1942</strong>, e sua invenção foi postumamente reconhecida pelo <strong>National Inventors Hall of Fame em 2014</strong>.</p>
+<div class="popup-highlight">
+<p>✨ "O cérebro das pessoas é mais fascinante do que o corpo" - Hedy Lamarr</p>
+</div>
+</div>
+</div>
+</div>
+ 
+    <!-- POPUP - Curiosidades -->
+<div id="popup-curiosidades" class="popup">
+<div class="popup-content">
+<div class="popup-header">
+<h2>💡 Curiosidades sobre Hedy Lamarr</h2>
+<span class="popup-close">&times;</span>
+</div>
+<div class="popup-body">
+<img src="./imagem/Heydi_Lamar.webp" alt="Curiosidades" class="popup-img">
+<ul class="popup-list">
+<li><strong>✍️ Nome artístico:</strong> Adotou Hedy Lamarr em homenagem à atriz Barbara La Marr após fugir do casamento para Londres em 1937.</li>
+<li><strong>🕊️ Herança judaica:</strong> Manteve em segredo durante toda a vida, inclusive de seus filhos, devido ao antissemitismo na Áustria-Hungria.</li>
+<li><strong>✨ Beleza e inteligência:</strong> Desafiou o estereótipo de que glamour e genialidade não coexistem.</li>
+<li><strong>👥 Figuras históricas:</strong> Durante o casamento com Mandl, teve contato com Benito Mussolini, mas se sentia presa e insatisfeita.</li>
+<li><strong>🎥 Carreira no cinema:</strong> Estrelou mais de 30 filmes em 28 anos, trabalhando com Clark Gable e James Stewart.</li>
+<li><strong>🔬 Paixão pela ciência:</strong> Seu interesse por engenharia começou na infância, mas foi deixado de lado pela influência artística da mãe.</li>
+<li><strong>🌟 Legado:</strong> Lembrada como uma das mulheres mais bonitas de Hollywood e pioneira da tecnologia moderna.</li>
+</ul>
+</div>
+</div>
+</div>
+ 
+    <!-- POPUP - Problemas e Desafios -->
+<div id="popup-desafios" class="popup">
+<div class="popup-content">
+<div class="popup-header">
+<h2>⚠️ Problemas e Desafios Enfrentados</h2>
+<span class="popup-close">&times;</span>
+</div>
+<div class="popup-body">
+<h3>Uma mulher genial não reconhecida</h3>
+<p>Até recentemente, a inovação de Lamarr passou despercebida, mesmo seu projeto tendo se tornado praticamente onipresente nas telecomunicações. Enquanto isso, a ex-estrela de Hollywood cansou-se da vida pública e tornou-se quase reclusa, falecendo em 2000 aos 85 anos.</p>
+<p>Naquela época, o mundo científico já havia começado a reconhecer suas contribuições, e Lamarr e Antheil foram homenageados com prêmios. Mas sua maior honraria, a inclusão no <strong>Hall da Fama dos Inventores Nacionais nos Estados Unidos</strong>, veio postumamente, reconhecendo que Lamarr e seu parceiro inventor <strong>"nunca lucraram com sua invenção durante suas vidas"</strong>.</p>
+<div class="popup-question">
+<p>🤔 Será que Lamarr tinha noção da importância que seu trabalho alcançaria — ou de como ele abriu novos caminhos para as mulheres nas áreas de ciência, tecnologia, engenharia e matemática (STEM)?</p>
+</div>
+<p>Além disso, enfrentou o preconceito de uma época em que mulheres não eram levadas a sério como inventoras, tendo sua genialidade ofuscada por sua beleza e carreira artística.</p>
+</div>
+</div>
+</div>
+ 
+    <!-- POPUP - Datas Importantes -->
+<div id="popup-datas" class="popup">
+<div class="popup-content">
+<div class="popup-header">
+<h2>📅 Datas Importantes</h2>
+<span class="popup-close">&times;</span>
+</div>
+<div class="popup-body">
+<ul class="popup-timeline">
+<li><strong>1914 (9 de novembro)</strong> - Nascimento de Hedwig Eva Maria Kiesler em Viena, Áustria</li>
+<li><strong>1937</strong> - Fuga do casamento com Mandl e mudança para Londres e depois EUA</li>
+<li><strong>1942</strong> - Hedy Lamarr e George Antheil receberam a patente nº 2.292.387 para o FHSS (Frequency-Hopping Spread Spectrum)</li>
+<li><strong>1997</strong> - Recebeu o prêmio Pioneer Award da Electronic Frontier Foundation</li>
+<li><strong>2000 (19 de janeiro)</strong> - Falecimento de Hedy Lamarr aos 85 anos na Flórida, EUA</li>
+<li><strong>2014</strong> - Inclusão postumamente no National Inventors Hall of Fame</li>
+<li><strong>2015</strong> - 11 de fevereiro instituído como Dia Internacional das Mulheres e Meninas na Ciência pela ONU</li>
+</ul>
+<div class="popup-highlight">
+<p>🎖️ Hedy Lamarr é uma figura histórica que não apenas se destacou como atriz e produtora, mas também como uma inventora que contribuiu significativamente para a tecnologia moderna. Sua invenção, o FHSS, é uma base para as telecomunicações modernas, como Wi-Fi e GPS.</p>
+
+</div>
+</div>
+</div>
+</div>
+ 
+
+
+    <script src="scritp.js"></script>
+</body>
+</html>
+ 
